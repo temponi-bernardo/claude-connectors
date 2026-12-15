@@ -2,7 +2,7 @@
   "name": "claude-connectors",
   "owner": { "name": "Bernardo Temponi", "url": "https://github.com/temponi-bernardo" },
   "metadata": {
-    "description": "MCP connectors for Claude: PUC Minas Canvas, multi-account Gmail and Spotify (bring your own app)."
+    "description": "MCP connectors for Claude: PUC Minas Canvas, multi-account Gmail, Spotify (bring your own app) and Gemini images (bring your own key)."
   },
   "plugins": [
     {
@@ -28,6 +28,14 @@
       "author": { "name": "Bernardo Temponi", "url": "https://github.com/temponi-bernardo" },
       "category": "entertainment",
       "tags": ["spotify", "music", "playlists", "library"]
+    },
+    {
+      "name": "gemini-image",
+      "source": "./connectors/gemini-image/plugin",
+      "description": "Generate and edit images with Google's Nano Banana models (Gemini 3.1 Flash Image, Gemini 3 Pro Image, Flash-Lite Image) using your own Gemini API key, with a hard monthly spending cap, 30-day storage and expiring links. Nothing is installed on your computer.",
+      "author": { "name": "Bernardo Temponi", "url": "https://github.com/temponi-bernardo" },
+      "category": "design",
+      "tags": ["gemini", "nano-banana", "image-generation", "images"]
     }
   ]
 }

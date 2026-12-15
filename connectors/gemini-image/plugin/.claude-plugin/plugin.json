@@ -1,0 +1,13 @@
+{
+  "name": "gemini-image",
+  "version": "0.1.0",
+  "description": "Generate and edit images in Claude with Google's Nano Banana models (Gemini 3.1 Flash Image, Gemini 3 Pro Image, Flash-Lite Image) using your own Gemini API key, with a hard monthly spending cap, 30-day storage and expiring links. Runs in the cloud; nothing is installed on your computer.",
+  "author": {
+    "name": "Bernardo Temponi",
+    "url": "https://github.com/temponi-bernardo"
+  },
+  "homepage": "https://claude-connectors-site.bftemponi.workers.dev/",
+  "repository": "https://github.com/temponi-bernardo/claude-connectors",
+  "license": "MIT",
+  "keywords": ["gemini", "nano-banana", "image-generation", "image-editing", "google"]
+}
