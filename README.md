@@ -5,11 +5,12 @@ Canvas.
 
 ## Connectors
 
-| Plugin                                        | What it does                                                                 |
-| --------------------------------------------- | ---------------------------------------------------------------------------- |
-| [`canvas-puc`](connectors/canvas-puc/plugin/) | PUC Minas's Canvas LMS: due dates, assignments, grades, announcements, files |
-| [`gmail`](connectors/gmail/plugin/)           | Multi-account Gmail: read, send, reply, forward, drafts and organize         |
-| [`spotify`](connectors/spotify/plugin/)       | Spotify with your own app: library, playlists, cleanups with preview/backup  |
+| Plugin                                            | What it does                                                                 |
+| ------------------------------------------------- | ---------------------------------------------------------------------------- |
+| [`canvas-puc`](connectors/canvas-puc/plugin/)     | PUC Minas's Canvas LMS: due dates, assignments, grades, announcements, files |
+| [`gmail`](connectors/gmail/plugin/)               | Multi-account Gmail: read, send, reply, forward, drafts and organize         |
+| [`spotify`](connectors/spotify/plugin/)           | Spotify with your own app: library, playlists, cleanups with preview/backup  |
+| [`gemini-image`](connectors/gemini-image/plugin/) | Gemini (Nano Banana) images with your own key, under a hard monthly cost cap |
 
 ## Install in Claude
 
